@@ -468,6 +468,7 @@ fs.writeFileSync(path.join(DIST, 'credits.html'), buildCredits());
 fs.writeFileSync(path.join(DIST, 'sources.html'), buildSources());
 
 fs.cpSync(path.join(ROOT, 'src/latent.css'), path.join(DIST, 'assets/latent.css'));
+fs.writeFileSync(path.join(DIST, '.nojekill'), ''); // disable Jekyll on GitHub Pages branch source
 fs.cpSync(path.join(ROOT, 'src/latent.js'), path.join(DIST, 'assets/latent.js'));
 fs.cpSync(path.join(ROOT, 'assets/fonts.css'), path.join(DIST, 'assets/fonts.css'));
 fs.cpSync(path.join(ROOT, 'assets/fonts'), path.join(DIST, 'assets/fonts'), { recursive: true });
