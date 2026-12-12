@@ -7,7 +7,7 @@
   const $ = id => document.getElementById(id);
   const PREFIX = location.pathname.includes('/films/') ? '../' : '';
   const TYPE = { negative: 'Color negative', slide: 'Color reversal', bw: 'Black & white' };
-  const STATUS = { current: 'Current', discontinued: 'Discontinued', relaunched: 'Relaunched', unknown: 'Status unknown' };
+  const STATUS = { current: 'Current', discontinued: 'Discontinued', relaunched: 'Relaunched', 'in production': 'In production', unknown: 'Status unknown' };
   const KIND = { series: 'Series', model: 'Model', revision: 'Revision', regional: 'Regional release', discontinued: 'Discontinued', relaunch: 'Relaunch', milestone: 'Milestone' };
 
   const dataEl = $('latent-data');
@@ -128,13 +128,15 @@
     return true;
   }
   function cardHTML(f) {
-    const chip = f.status && f.status !== 'unknown' ? `<span class="status-chip ${f.status}">${esc(STATUS[f.status])}</span>` : '';
-    const art = f.packaging
+    const chip = f.status && f.status !== 'unknown' ? `<span class="status-chip ${String(f.status).replace(/\s+/g, '-')}">${esc(STATUS[f.status] || f.status)}</span>` : '';
+    const art = f.cardMedia
       ? frame(f.cardMedia, 'card-photo', { alt: `${f.brand} ${f.name} — archival photograph` })
       : `<div class="media-frame unavailable card-photo"><span class="image-fallback">Original packaging image pending<small>This record is text-only until a reliable photograph is sourced.</small></span></div>`;
     const credit = f.packaging
       ? `<div class="object-credit">${f.packaging.note ? esc(f.packaging.note) + ' · ' : ''}${creditHTML(f.packaging)}</div>`
-      : `<div class="object-credit">Record documented in text · packaging image pending</div>`;
+      : f.cardMedia
+        ? `<div class="object-credit">${f.cardMedia.note ? esc(f.cardMedia.note) + ' · ' : ''}${creditHTML(f.cardMedia)}</div>`
+        : `<div class="object-credit">Record documented in text · packaging image pending</div>`;
     return `<article class="film-card">
 <button aria-label="${saved.has(f.id) ? 'Remove' : 'Save'} ${esc(f.name)}" aria-pressed="${saved.has(f.id)}" class="save ${saved.has(f.id) ? 'on' : ''}" data-save="${f.id}" type="button">★</button>
 <a class="card-main" href="${PREFIX}films/${f.id}.html">

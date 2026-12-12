@@ -102,6 +102,10 @@ try {
     title: document.title
   })`);
   console.log('index checks:', checks);
+  const phx = await evaluate(ws, `JSON.stringify([...document.querySelectorAll('.film-card')].filter(c=>/Phoenix/.test(c.textContent)).map(c=>({t:c.querySelector('h3').textContent, img:!!c.querySelector('img'), chip:(c.querySelector('.status-chip')||{}).textContent||'EMPTY'})))`);
+  console.log('phoenix cards:', phx);
+  const ekta = await evaluate(ws, `JSON.stringify((()=>{const c=[...document.querySelectorAll('.film-card')].find(c=>/Ektachrome 135/.test(c.textContent)); return {iso:c.querySelector('.sub').textContent, chip:(c.querySelector('.status-chip')||{}).textContent||'EMPTY', year:c.querySelector('.card-meta span').textContent};})())`);
+  console.log('ekta card:', ekta);
 
   // ---- film page ----
   await send(ws, 'Page.navigate', { url: BASE + '/films/gold.html' });
