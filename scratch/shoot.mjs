@@ -1,4 +1,4 @@
-﻿// Headless Chrome verification for LATENT dist 鈥?own process only (killed at end).
+// Headless Chrome verification for LATENT dist 鈥?own process only (killed at end).
 // Usage: node shoot.mjs  鈫?writes scratch/shots/*.png and prints checks.
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
@@ -86,6 +86,9 @@ try {
   const labY = await evaluate(ws, 'document.getElementById("photographs").getBoundingClientRect().top + window.scrollY - 70');
   await evaluate(ws, `window.scrollTo(0, ${labY})`); await sleep(500);
   await shot(ws, 'desktop-photographs.png', { full: false });
+  const learnY = await evaluate(ws, '(document.querySelector(".lesson.wide") || document.getElementById("learn")).getBoundingClientRect().top + window.scrollY - 90');
+  await evaluate(ws, `window.scrollTo(0, ${learnY})`); await sleep(500);
+  await shot(ws, 'desktop-learn.png', { full: false });
 
   // ---- checks on index ----
   const checks = await evaluate(ws, `JSON.stringify({
@@ -94,6 +97,7 @@ try {
     brokenImgs: [...document.querySelectorAll('img')].filter(i => i.complete && i.naturalWidth === 0).length,
     chips: document.querySelectorAll('.status-chip').length,
     timelineEvents: document.querySelectorAll('#timeIndex button').length,
+    timelineMedia: (() => { try { return JSON.parse(document.getElementById('latent-data').textContent).events.filter(e => e.media).length; } catch (e) { return -1; } })(),
     fonts: document.fonts.status,
     title: document.title
   })`);

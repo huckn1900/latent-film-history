@@ -834,7 +834,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:tmax"
+        ],
         "samples": []
       }
     },
@@ -1255,7 +1257,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:portra98"
+        ],
         "samples": []
       }
     },
@@ -1652,7 +1656,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:cine"
+        ],
         "samples": [
           "sample:cine:1"
         ]
@@ -1861,7 +1867,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:acros"
+        ],
         "samples": []
       }
     },
@@ -1941,7 +1949,9 @@
       },
       "media": {
         "packaging": [],
-        "samples": []
+        "samples": [
+          "sample:phoenix:1"
+        ]
       }
     },
     {
@@ -2004,7 +2014,9 @@
       },
       "media": {
         "packaging": [],
-        "samples": []
+        "samples": [
+          "sample:phoenix2:1"
+        ]
       }
     },
     {
@@ -2065,7 +2077,9 @@
       },
       "character": "Daylight-balanced professional C-41 color negative in the Portra portrait/wedding lineage, relaunched under the Ektacolor name in March 2026; natural skin tones and scanning-friendly rendering.",
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:ektacolor"
+        ],
         "samples": []
       },
       "verification": {
@@ -2177,7 +2191,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:plusx"
+        ],
         "samples": []
       }
     },
@@ -2268,7 +2284,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:panatomicx"
+        ],
         "samples": []
       }
     },
@@ -2340,7 +2358,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:hse"
+        ],
         "samples": []
       }
     },
@@ -2413,7 +2433,9 @@
       },
       "media": {
         "packaging": [],
-        "samples": []
+        "samples": [
+          "sample:hie:1"
+        ]
       }
     },
     {
@@ -2552,7 +2574,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:kodacolor"
+        ],
         "samples": []
       }
     },
@@ -2617,7 +2641,9 @@
         ]
       },
       "media": {
-        "packaging": [],
+        "packaging": [
+          "packaging:techpan"
+        ],
         "samples": []
       }
     },

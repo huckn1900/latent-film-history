@@ -130,7 +130,7 @@
   function cardHTML(f) {
     const chip = f.status && f.status !== 'unknown' ? `<span class="status-chip ${f.status}">${esc(STATUS[f.status])}</span>` : '';
     const art = f.packaging
-      ? frame(f.packaging, 'card-photo', { alt: `${f.brand} ${f.name} — packaging photograph` })
+      ? frame(f.cardMedia, 'card-photo', { alt: `${f.brand} ${f.name} — archival photograph` })
       : `<div class="media-frame unavailable card-photo"><span class="image-fallback">Original packaging image pending<small>This record is text-only until a reliable photograph is sourced.</small></span></div>`;
     const credit = f.packaging
       ? `<div class="object-credit">${f.packaging.note ? esc(f.packaging.note) + ' · ' : ''}${creditHTML(f.packaging)}</div>`

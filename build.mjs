@@ -71,7 +71,7 @@ function objectCredit(f, m) {
 // ---------- timeline data (film milestones + curated extra events, chronological) ----------
 const typeOf = f => f.identity.type;
 const events = [
-  ...extraEvents.map(e => ({ year: e.year, kind: e.kind || 'milestone', title: e.title, story: e.history, source: e.sourceUrl || '', art: e.art || '', filmId: null })),
+  ...extraEvents.map(e => ({ year: e.year, kind: e.kind || 'milestone', title: e.title, story: e.history, source: e.sourceUrl || '', art: e.art || '', artImage: e.artImage || '', filmId: null })),
   ...films.map(f => ({
     year: f.identity.milestoneYear, kind: 'model',
     title: `${f.identity.brand} ${f.identity.name}`, story: f.historical.background || f.character,
@@ -145,13 +145,14 @@ function buildIndex() {
   const embed = {
     events: events.map(e => ({
       year: e.year, title: e.title, story: e.story, source: e.source, art: e.art, filmId: e.filmId,
-      media: e.filmId ? resolveMedia((byId[e.filmId].media.packaging || [])[0]) : null
+      media: e.filmId ? resolveMedia((byId[e.filmId].media.packaging || [])[0]) : (e.artImage ? resolveMedia(e.artImage) : null)
     })),
     films: films.map(f => ({
       id: f.id, brand: f.identity.brand, name: f.identity.name, type: f.identity.type,
       status: f.identity.status, year: f.identity.milestoneYear, iso: f.technical.iso,
       isoNominal: f.technical.isoNominal, process: f.technical.process, character: f.character,
-      packaging: resolveMedia((f.media.packaging || [])[0])
+      packaging: resolveMedia((f.media.packaging || [])[0]),
+      cardMedia: resolveMedia((f.media.packaging || [])[0]) || (f.media.samples || []).map(resolveMedia).filter(Boolean)[0] || null
     })),
     samples: Object.fromEntries(films.map(f => [f.id, (f.media.samples || []).map(resolveMedia).filter(Boolean)])),
     savedKey: 'latent-saved-v1'
@@ -246,11 +247,10 @@ ${headerHTML('', 'index')}
 
 <article class="lesson wide"><div class="eyebrow">LESSON 03 / CHEMICAL DEVELOPMENT</div><h3>Three processing families.</h3>
 <p>The same exposed latent image becomes three different pictures depending on the chemistry it meets. This is why a film's process is part of its identity.</p>
-<div class="compare-toolbar" style="border-top:0;padding-top:0">
-<div><strong style="font-size:14px">C-41 · color negative</strong><p style="margin:6px 0 0;color:var(--ink-2);font-size:13.5px;line-height:1.65">Color developer forms dyestuff images in the three emulsion layers, then a bleach-fix removes the developed color and the silver in one bath. The result is the orange-mask negative used for prints. Standard temperature 37.8&nbsp;°C.</p></div>
-<div><strong style="font-size:14px">E-6 · color reversal</strong><p style="margin:6px 0 0;color:var(--ink-2);font-size:13.5px;line-height:1.65">First developer exposes the silver image, it is bleached, the unexposed halide is fogged and re-developed to color, then cleared. The result is a positive transparency — a slide.</p></div>
-<div><strong style="font-size:14px">B&amp;W negative</strong><p style="margin:6px 0 0;color:var(--ink-2);font-size:13.5px;line-height:1.65">Developer turns exposed silver halide to metallic silver, a stop bath halts it, a fixer removes unexposed halide. No color couplers are involved. Chromogenic B&amp;W films like Ilford XP2 instead follow C-41.</p></div>
-<div></div>
+<div class="process-grid">
+<div><strong>C-41 · color negative</strong><p>Color developer forms dyestuff images in the three emulsion layers, then a bleach-fix removes the developed color and the silver in one bath. The result is the orange-mask negative used for prints. Standard temperature 37.8&nbsp;°C.</p></div>
+<div><strong>E-6 · color reversal</strong><p>First developer exposes the silver image, it is bleached, the unexposed halide is fogged and re-developed to color, then cleared. The result is a positive transparency — a slide.</p></div>
+<div><strong>B&amp;W negative</strong><p>Developer turns exposed silver halide to metallic silver, a stop bath halts it, a fixer removes unexposed halide. No color couplers are involved. Chromogenic B&amp;W films like Ilford XP2 instead follow C-41.</p></div>
 </div></article>
 
 <article class="quiz"><div class="eyebrow" id="quizProgress">EXPERIMENT 01 / FILM HISTORY</div><h3 id="quizQuestion"></h3>

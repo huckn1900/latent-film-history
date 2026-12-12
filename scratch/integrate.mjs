@@ -63,7 +63,7 @@ const led = readJSON(ledPath);
 const byId = new Map(led.images.map(i => [i.id, i]));
 const byLocal = new Map(led.images.map(i => [i.local, i]));
 let added = 0, skipped = 0;
-for (const name of ['images-packaging-new.json', 'images-packaging-retry.json', 'images-samples.json', 'images-samples-new.json']) {
+for (const name of ['images-packaging-new.json', 'images-packaging-retry.json', 'images-samples.json', 'images-samples-new.json', 'pack-p1.json', 'pack-p2.json', 'pack-p3.json', 'pack-p4.json', 'pack-p5.json', 'samples-gap.json']) {
   const p = path.join(LR, name);
   if (!fs.existsSync(p)) continue;
   let arr;
