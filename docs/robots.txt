@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huckn1900.github.io/latent-film-history/sitemap.xml

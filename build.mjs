@@ -14,7 +14,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
 
 // ---------- load ----------
-const readJSON = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+const readJSON = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8').replace(/^﻿/, ''));
 const filmsDoc = readJSON('data/films.json');
 const ledger = readJSON('data/licenses.json');
 const sourcesDoc = readJSON('data/sources.json');
@@ -484,6 +484,13 @@ if (site.baseUrl) {
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(u => `  <url><loc>${base}/${u}</loc></url>`).join('\n') + '\n</urlset>\n');
 }
+
+// ---------- publish mirror ----------
+// GitHub Pages branch source only serves / or /docs → mirror dist/ to docs/ for publishing.
+// dist/ stays the local build output (serve.mjs / shoot.mjs); docs/ is what gets committed.
+const DOCS = path.join(ROOT, 'docs');
+fs.rmSync(DOCS, { recursive: true, force: true });
+fs.cpSync(DIST, DOCS, { recursive: true });
 
 // ---------- report ----------
 const missingPackaging = films.filter(f => !(f.media.packaging || []).length).map(f => f.id);

@@ -7,3 +7,6 @@ scratch/latent-research/
 legacy/
 # release bundles (published separately)
 releases/
+
+# local build output (docs/ is the published mirror)
+dist/
