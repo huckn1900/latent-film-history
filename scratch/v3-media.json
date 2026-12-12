@@ -1,0 +1,221 @@
+{
+  "packaging": {
+    "kchrome": {
+      "file": "Kodachrome K135 20 Color Reversal Film Expired in 1961.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kodachrome_K135_20_Color_Reversal_Film_Expired_in_1961.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodachrome_K135_20_Color_Reversal_Film_Expired_in_1961.jpg",
+      "note": "Later K135 specimen · expired 1961",
+      "author": "",
+      "license": ""
+    },
+    "agfa": {
+      "file": "Agfacolor Umkehr-Film T 1957.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Agfacolor_Umkehr-Film_T_1957.jpg",
+      "note": "Later Agfacolor family specimen · 1957, not the 1936 Neu package",
+      "author": "",
+      "license": ""
+    },
+    "trix": {
+      "file": "Kodak Professional Film 400TX.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kodak_Professional_Film_400TX.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_Professional_Film_400TX.jpg",
+      "note": "Later 50th anniversary package",
+      "author": "",
+      "license": ""
+    },
+    "ekta": {
+      "file": "Kodak Ektachrome F 35mm Slide Film - Expired February 1963.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kodak_Ektachrome_F_35mm_Slide_Film_-_Expired_February_1963.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_Ektachrome_F_35mm_Slide_Film_-_Expired_February_1963.jpg",
+      "note": "Later Ektachrome F family specimen · expired 1963",
+      "author": "",
+      "license": ""
+    },
+    "fp4": {
+      "file": "Ilford FP4 Plus - Black & white film with original box.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ilford_FP4_Plus_-_Black_%26_white_film_with_original_box.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ilford_FP4_Plus_-_Black_%26_white_film_with_original_box.jpg",
+      "note": "Later FP4 Plus family specimen, not original FP4",
+      "author": "",
+      "license": ""
+    },
+    "kcolor": {
+      "file": "Kodacolor II - Film for colour prints.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kodacolor_II_-_Film_for_colour_prints.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodacolor_II_-_Film_for_colour_prints.jpg",
+      "note": "Kodacolor II cartridge",
+      "author": "",
+      "license": ""
+    },
+    "hp5": {
+      "file": "Ilford HP5 Autowinder film.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ilford_HP5_Autowinder_film.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ilford_HP5_Autowinder_film.jpg",
+      "note": "HP5 Autowinder · 72-exposure variant",
+      "author": "",
+      "license": ""
+    },
+    "gold": {
+      "file": "Kodak-gold-200.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kodak-gold-200.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak-gold-200.jpg",
+      "note": "Gold 200 · 36 exposures",
+      "author": "",
+      "license": ""
+    },
+    "hp5plus": {
+      "file": "Ilford HP5 Plus - Black & white film with original box.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ilford_HP5_Plus_-_Black_%26_white_film_with_original_box.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ilford_HP5_Plus_-_Black_%26_white_film_with_original_box.jpg",
+      "note": "HP5 Plus cartridge and box",
+      "author": "",
+      "license": ""
+    },
+    "velvia": {
+      "file": "Fujichrome RVP50.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Fujichrome_RVP50.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fujichrome_RVP50.jpg",
+      "note": "Later Velvia 50 formulation",
+      "author": "",
+      "license": ""
+    },
+    "delta": {
+      "file": "Ilford Delta 100 Professional 135 film cartridge 01.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ilford_Delta_100_Professional_135_film_cartridge_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ilford_Delta_100_Professional_135_film_cartridge_01.jpg",
+      "note": "Delta 100 Professional cartridge",
+      "author": "",
+      "license": ""
+    },
+    "provia": {
+      "file": "Fujichrome Provia 100F - 01.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fujichrome_Provia_100F_-_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fujichrome_Provia_100F_-_01.jpg",
+      "note": "Provia 100F specimen",
+      "author": "",
+      "license": ""
+    },
+    "ektar": {
+      "file": "Kodak Ektar 100 135 film cartridge (01).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kodak_Ektar_100_135_film_cartridge_%2801%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_Ektar_100_135_film_cartridge_%2801%29.jpg",
+      "note": "Ektar 100 cartridge",
+      "author": "",
+      "license": ""
+    },
+    "portra": {
+      "file": "Kodak analog film reel Portra 400 (27940330389).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kodak_analog_film_reel_Portra_400_%2827940330389%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_analog_film_reel_Portra_400_%2827940330389%29.jpg",
+      "note": "Portra 400 specimen",
+      "author": "",
+      "license": ""
+    },
+    "e100": {
+      "file": "Kodak EKTACHROME100 2018.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kodak_EKTACHROME100_2018.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kodak_EKTACHROME100_2018.jpg",
+      "note": "2018 Ektachrome packaging",
+      "author": "",
+      "license": ""
+    }
+  },
+  "packagingReferences": {
+    "tmax": "https://www.kodak.com/en/still-film/",
+    "portra98": "https://petapixel.com/2021/06/03/1998-promotional-video-for-kodak-portra-film-is-a-blast-from-the-past/",
+    "cine": "https://cine.st/collections/cinestill",
+    "acros": "https://www.fujifilm.com/ca/en/business/professional-photography/film",
+    "phoenix": "https://www.harmanphoto.co.uk/harman-phoenix-200",
+    "phoenix2": "https://www.harmanphoto.co.uk/harman-phoenix-ii-35mm",
+    "ektacolor": "https://www.kodak.com/en/still-film/product/professional/ektacolor-film/"
+  },
+  "samples": {
+    "gold": [
+      {
+        "file": "Love locks on Westminster Bridge.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Love_locks_on_Westminster_Bridge.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Love_locks_on_Westminster_Bridge.jpg",
+        "note": "Lomo LC-W · London, 2018",
+        "author": "Nick Page",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "velvia": [
+      {
+        "file": "Ponte 25 de Abril (40824976620).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ponte_25_de_Abril_%2840824976620%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ponte_25_de_Abril_%2840824976620%29.jpg",
+        "note": "Nikon FM2 · Lisbon, 1998 · digitized and processed by photographer",
+        "author": "Pedro Mendes (pedrik)",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "portra": [
+      {
+        "file": "Prague National Theatre, New Stage (29965493096).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Prague_National_Theatre%2C_New_Stage_%2829965493096%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Prague_National_Theatre%2C_New_Stage_%2829965493096%29.jpg",
+        "note": "Praktica BX20S · Prague, 2016",
+        "author": "Jim Killock",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "provia": [
+      {
+        "file": "Toronto Sunset (44123145164).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Toronto_Sunset_%2844123145164%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Toronto_Sunset_%2844123145164%29.jpg",
+        "note": "35mm Provia 100F · Toronto, 2018",
+        "author": "Kevo89",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "cine": [
+      {
+        "file": "-i---i- (46770612764).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/-i---i-_%2846770612764%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:-i---i-_%2846770612764%29.jpg",
+        "note": "Canon AE-1 · C-41 home development, 2019",
+        "author": "Lisérgico",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "ektar": [
+      {
+        "file": "Here comes the Spring - Flickr - Khánh Hmoong.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Here_comes_the_Spring_-_Flickr_-_Kh%C3%A1nh_Hmoong.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Here_comes_the_Spring_-_Flickr_-_Kh%C3%A1nh_Hmoong.jpg",
+        "note": "Nikon FM · 2015",
+        "author": "Khánh Hmoong",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "delta": [
+      {
+        "file": "The Hour Is Late - Flickr - incidencematrix.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/The_Hour_Is_Late_-_Flickr_-_incidencematrix.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Hour_Is_Late_-_Flickr_-_incidencematrix.jpg",
+        "note": "Minox 35 GT-E · EI 400, pushed +2 · 2024",
+        "author": "incidencematrix",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "hp5plus": [
+      {
+        "file": "HENKA...EXPIRED 35MM FILM (EXPLORE, 10-17-2025). - Flickr - Salty Lens (Jonny).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HENKA...EXPIRED_35MM_FILM_%28EXPLORE%2C_10-17-2025%29._-_Flickr_-_Salty_Lens_%28Jonny%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HENKA...EXPIRED_35MM_FILM_%28EXPLORE%2C_10-17-2025%29._-_Flickr_-_Salty_Lens_%28Jonny%29.jpg",
+        "note": "Leica M6 · expired HP5 Plus · Honolulu, 2025",
+        "author": "Salty Lens (Jonny)",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "sampleReferences": {
+    "kchrome": "https://commons.wikimedia.org/wiki/Category:Photographs_taken_on_Kodachrome_film",
+    "trix": "https://commons.wikimedia.org/wiki/Category:Photographs_taken_on_Kodak_TRI-X_film",
+    "ekta": "https://www.lomography.com/films/871911185-kodak-ektachrome/photos",
+    "gold": "https://www.lomography.com/films/871920737-kodak-gold-200-35mm/photos"
+  }
+}

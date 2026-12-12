@@ -1,0 +1,9 @@
+﻿# verification artifacts & unverified quarantined downloads (provenance incomplete)
+scratch/quarantine-samples/
+scratch/.chrome-shoot/
+scratch/shots/
+scratch/latent-research/
+# V3 legacy single-file archive (superseded by V4 pipeline)
+legacy/
+# release bundles (published separately)
+releases/

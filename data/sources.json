@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-11",
+  "registry": {
+    "kodak": {
+      "label": "Kodak · Company milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/"
+    },
+    "kodachrome": {
+      "label": "Kodak · Film chronology",
+      "url": "https://www.kodak.com/en/motion/page/chronology-of-film/"
+    },
+    "leica": {
+      "label": "Leica · 1914 prototype",
+      "url": "https://timeline.leica-camera.com/en/years/1914"
+    },
+    "leica25": {
+      "label": "Leica · 1925 production camera",
+      "url": "https://timeline.leica-camera.com/en/years/1925"
+    },
+    "format": {
+      "label": "Photographic formats after 1924",
+      "url": "https://www.taminoautographs.com/blogs/autograph-blog/the-history-of-photographic-formats-after-1924"
+    },
+    "agfa": {
+      "label": "Photographic Resource Center · Color photography timeline",
+      "url": "https://www.prcboston.org/archived/GODOWSKY/timeline.htm"
+    },
+    "ilford": {
+      "label": "ILFORD PHOTO · Company history",
+      "url": "https://www.ilfordphoto.com/about-us/history/"
+    },
+    "fuji": {
+      "label": "Fujifilm · 90th anniversary history",
+      "url": "https://holdings.fujifilm.com/special/90th/en/history/"
+    },
+    "ektachrome": {
+      "label": "Early Kodak Ektachrome · Historical catalog research",
+      "url": "https://www.photomemorabilia.co.uk/Colour_Darkroom/Early_Kodak_Ektachrome.html"
+    },
+    "rescue": {
+      "label": "Film Rescue · Historical stock database",
+      "url": "https://www.filmrescue.com/film-database/film-types/"
+    },
+    "portra": {
+      "label": "Kodak Portra · 2010 launch announcement",
+      "url": "https://www.prnewswire.com/news-releases/kodak-continues-to-enhance-award-winning-professional-film-portfolio-102848974.html"
+    },
+    "portra98": {
+      "label": "1998 Portra promotional film archive",
+      "url": "https://petapixel.com/2021/06/03/1998-promotional-video-for-kodak-portra-film-is-a-blast-from-the-past/"
+    },
+    "provia": {
+      "label": "Provia 100F · Product history",
+      "url": "https://www.analog.cafe/r/fujifilm-provia-100f-slide-film-review-ensh"
+    },
+    "cine": {
+      "label": "CineStill · Company history",
+      "url": "https://cine.st/pages/about-cinestill-film"
+    },
+    "e100": {
+      "label": "Kodak · Ektachrome begins shipping",
+      "url": "https://www.kodak.com/en/company/press-release/ektachrome-film-begins-shipping/"
+    },
+    "acros": {
+      "label": "DPReview · Acros II release in Japan",
+      "url": "https://www.dpreview.com/news/fujifilm-confirms-release-date-for-neopan-100-acros-ii-emulsion-for-35mm-120-formats/"
+    },
+    "phoenix": {
+      "label": "Harman · Phoenix launch",
+      "url": "https://www.harmantechnology.com/harman-photo-announces-world-newest-colour-film/"
+    },
+    "ektacolor": {
+      "label": "Kodak · Ektacolor Pro product family",
+      "url": "https://www.kodak.com/en/still-film/product/professional/ektacolor-film/"
+    },
+    "kodak26": {
+      "label": "PhotoWorkout · March 2026 professional film launch",
+      "url": "https://www.photoworkout.com/kodak-ektacolor-pro-ektapan-film/"
+    },
+    "phoenix2": {
+      "label": "Harman · Phoenix II launch",
+      "url": "https://www.harmantechnology.com/the-journey-continues-harman-photo-launches-harman-phoenix-ii/"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "year": 1914,
+    "kind": "milestone",
+    "title": "A smaller camera changes everything.",
+    "history": "Oskar Barnack’s Ur-Leica prototype adapted 35mm cinema film for still photography. The 24 × 36 mm image area would become a defining format.",
+    "sourceUrl": "https://timeline.leica-camera.com/en/years/1914",
+    "art": "24 × 36 mm"
+  },
+  {
+    "year": 1925,
+    "kind": "milestone",
+    "title": "Photography goes portable.",
+    "history": "Leica I enters series production, making the compact 35mm camera a practical tool for spontaneous photography and photojournalism.",
+    "sourceUrl": "https://timeline.leica-camera.com/en/years/1925",
+    "art": "Leica I"
+  },
+  {
+    "year": 1934,
+    "kind": "milestone",
+    "title": "The cassette becomes a standard.",
+    "history": "Kodak introduces the preloaded 135 cartridge with the Retina era, making daylight loading of 35mm still film more convenient.",
+    "sourceUrl": "https://www.taminoautographs.com/blogs/autograph-blog/the-history-of-photographic-formats-after-1924",
+    "art": "135 / 35 mm"
+  }
+]

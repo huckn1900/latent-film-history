@@ -1,0 +1,77 @@
+{
+  "note": "Researched records held out of the Phase-1 (35mm/135) site.",
+  "records": [
+    {
+      "id": "ektapan",
+      "identity": {
+        "brand": "Kodak",
+        "name": "Ektapan",
+        "format": "135",
+        "type": "bw",
+        "status": "discontinued",
+        "statusNote": "Legacy Ektapan (EKP) discontinued — the F-10 datasheet (December 2002) carries Kodak's discontinuance notice and recommends T-Max 100 as the alternative; the Wikipedia discontinued-films table gives '?–2002' (introduction year Unknown). IMPORTANT: the 'Ektapan 100/400/P3200' films sold since March 2026 are a separate, renamed product (the T-Max line, per press reports — Kodak has not confirmed same emulsion), not a continuation of this legacy film.",
+        "milestoneYear": 2002,
+        "milestoneLabel": "End of the line — the F-10 datasheet (December 2002) carries Kodak's discontinuance notice for Ektapan/EKP; introduction year Unknown (Wikipedia gives '?–2002'). The March 2026 'Ektapan 100/400' is a separate, renamed product."
+      },
+      "events": [
+        {
+          "year": 1996,
+          "kind": "revision",
+          "label": "Ektapan was an established product by this date — the located F-10 datasheet copy carries the edition-history header 'December 2002 • F-10 F-7 October 1996' (header reading; the F-7/1996 linkage is an interpretation, not independently verified). Wikipedia discontinued-films table also cites Kodak publication F-33 (1998, p.2) for the film.",
+          "source": "https://125px.com/docs/film/kodak/f10-Ektapan.pdf"
+        },
+        {
+          "year": 2002,
+          "kind": "discontinued",
+          "label": "Discontinued — the F-10 datasheet (December 2002, ©1997 Eastman Kodak) carries the notice: 'KODAK EKTAPAN Film has been discontinued. As a recommended alternative, we suggest KODAK PROFESSIONAL T-MAX 100 Film / 100TMX, which may be suitable for some applications.' The Wikipedia discontinued-films table gives '?–2002'. (35mm.org's Ektapan page lists 'First released 2002' — contradicted by the F-10 notice; treated as erroneous.)",
+          "source": "https://125px.com/docs/film/kodak/f10-Ektapan.pdf"
+        },
+        {
+          "year": 2026,
+          "kind": "relaunch",
+          "label": "REPORTED — name revival, separate product: Eastman Kodak announced the 'EKTAPAN' family (Ektapan 100/400/P3200) on March 24, 2026. Per PetaPixel, Kosmo Foto and The Grain Archive's rename table, this is a rename of the T-Max line (100/400/P3200); press and side-by-side tests report it as the same emulsion, though Kodak itself has not confirmed this. The 2026 Ektapan 100 is sold in 135/120/4×5 — unlike the legacy Ektapan (sheets and wide rolls only). Recorded as a name revival on a different product, not a continuation of the legacy film.",
+          "source": "https://petapixel.com/2026/03/24/kodak-revives-the-ektapan-name-for-three-new-black-and-white-films/"
+        }
+      ],
+      "technical": {
+        "iso": "100 (ISO 100/21° — 'medium-speed' per F-10)",
+        "isoNominal": 100,
+        "process": "B&W negative (gelatin-silver)",
+        "base": "7-mil ESTAR Thick polyester (sheets 4×5; 70mm roll, per F-10); 3½-in rolls on base spec 154. The Wikipedia discontinued-films table codes 'T' (triacetate) — conflicts with F-10's ESTAR (polyester); the primary datasheet is taken as authoritative.",
+        "grain": "Very fine grain with high resolving power (F-10 features list); retouching surface on both the base and emulsion sides.",
+        "colorCharacteristics": "B&W negative, panchromatic — very fine grain, high resolving power, good detail rendition; positioned by Kodak for portrait and close-up work with electronic flash and for commercial, industrial and scientific applications under daylight or tungsten illumination (F-10).",
+        "latitude": "Reciprocity (F-10): no correction from 1/1000 to 1/10 s; 1 s add 1 stop & cut development 10%; 10 s add 2 stops & cut 20%; 100 s add 3 stops & cut 30%. Filter factors (daylight): No.8 ×2, No.11 ×4, No.15 ×3, No.25 ×8, No.47 ×5, No.58 ×8, polarizing ×2.5. No general latitude figures located.",
+        "development": "F-10 gives times for T-MAX RS, XTOL, HC-110 (dilutions A/B), D-76, DK-50 (1:1), MICRODOL-X and KODAK Developer (tank and tray). Handling: no safelight — 'Handle unprocessed film only in total darkness' (F-10); long rolls developed on reels (HC-110 B per F-10 long-roll notes)."
+      },
+      "historical": {
+        "manufacturer": "Eastman Kodak",
+        "background": "Kodak Ektapan (EKP) was a medium-speed (ISO 100/21°) panchromatic black-and-white negative with very fine grain, pitched by Kodak for portrait and close-up work with electronic flash and for commercial, industrial and scientific applications under daylight or tungsten illumination. It was not a general-photography consumer film: the F-10 datasheet (December 2002) lists only sheet sizes (4×5, 5×7, 8×10, 11×14 on 7-mil ESTAR Thick) and wide rolls (70mm and 3½-in × 75 ft) — no 135 cartridge format. The same datasheet carries Kodak's discontinuance notice, recommending T-Max 100 as an alternative; the Wikipedia discontinued-films table gives the span as '?–2002' (introduction year Unknown). In March 2026 Eastman Kodak revived the Ektapan name for a new family — Ektapan 100/400/P3200 — which press reports describe as a rename of the T-Max line (REPORTED; Kodak has not confirmed same emulsion); unlike the legacy film, the 2026 Ektapan 100 is sold in 135.",
+        "importance": "Kodak's fine-grain graphic-arts/scientific B&W negative — the ISO 100 detail stock for flash portraiture and commercial reproduction work, offered only in sheet and wide-roll formats.",
+        "significance": "A niche professional stock remembered mainly by graphic-arts, technical and alternative-process workers; its name's 2026 return (on renamed T-Max emulsions) is a separate event and is recorded here only as a reported name revival.",
+        "revisions": "Introduction year Unknown (Wikipedia '?–2002'); established product by October 1996 per the F-10 edition-history header (interpretation); F-10 December 2002 edition carries the discontinuance notice → T-Max 100 recommended as alternative.",
+        "discontinuation": "Discontinued per the F-10 datasheet (December 2002): 'KODAK EKTAPAN Film has been discontinued. As a recommended alternative, we suggest KODAK PROFESSIONAL T-Max 100 Film / 100TMX.' Wikipedia table: '?–2002'. 35mm.org's 'First released 2002' contradicts the notice and is treated as erroneous."
+      },
+      "character": "A very fine-grain, medium-speed (ISO 100) panchromatic B&W negative for portrait, close-up and commercial/scientific work, with retouching surfaces on both sides and 'high resolving power' (F-10). Sold only as sheet film (4×5–11×14) and wide rolls (70mm, 3½-in) — never as a 135 cartridge film — and discontinued by December 2002 in favor of T-Max 100.",
+      "verification": {
+        "confidence": "high",
+        "flags": [
+          "FORMAT: the legacy Ektapan had no 135 format — F-10 (December 2002) lists sheets (4×5, 5×7, 8×10, 11×14) and wide rolls (70mm, 3½-in × 75 ft) only. The archive's format:'135' field reflects the catalog schema; the 135 connection exists only via the 2026 Ektapan 100 (renamed T-Max emulsion, sold in 135/120/4×5). Flagged for the lead.",
+          "Introduction year Unknown — Wikipedia discontinued-films table gives '?–2002'; no introduction source located. milestoneYear 2002 = the only firmly dated event (discontinuance notice on the F-10 datasheet).",
+          "35mm.org's Ektapan page lists 'First released 2002' — contradicted by the F-10 December 2002 discontinuance notice and the F-7 October 1996 edition-history header; treated as erroneous.",
+          "Base conflict: the Wikipedia table codes 'T' (triacetate); F-10 lists 7-mil ESTAR Thick polyester for sheets and the 70mm roll. F-10 (primary source) taken as authoritative.",
+          "The 2026 'Ektapan 100/400/P3200' is recorded as REPORTED name revival (renamed T-Max line per press; Kodak has not confirmed same emulsion) — a separate product from the legacy Ektapan. Cross-reference: batch-3a 'tmax' record statusNote covers the same announcement.",
+          "The F-10 header 'December 2002 • F-10 F-7 October 1996' is read as edition history; the F-7/1996 linkage is an interpretation of the header, not independently verified."
+        ],
+        "sources": [
+          "https://125px.com/docs/film/kodak/f10-Ektapan.pdf",
+          "https://en.wikipedia.org/wiki/List_of_discontinued_photographic_films",
+          "https://www.35mm.org/film/kodak-ektapan",
+          "https://petapixel.com/2026/03/24/kodak-revives-the-ektapan-name-for-three-new-black-and-white-films/",
+          "https://kosmofoto.com/2026/03/eastman-kodak-reveals-new-ektacolor-pro-and-ektapan-film-ranges/",
+          "https://thegrainarchive.com/guides/kodak-film-renames-2026/",
+          "https://www.kodak.com/en/still-film/product/professional/ektapan-film/"
+        ]
+      }
+    }
+  ]
+}
